@@ -149,19 +149,6 @@ Grounded Response
 
 ---
 
-# 📁 Project Structure
-
-```
-Day19-RAG-Architecture/
-│
-├── README.md
-├── RAG_Architecture_Day19.pdf
-├── rag_pipeline.png
-└── pseudocode.py
-```
-
----
-
 # 💼 Real-World Applications
 
 - 📄 Chat with PDFs
